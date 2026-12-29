@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/README.es.md
+!/PRIVACY.md
+!/media/
+/media/*
+!/media/icon.svg
+!/media/home-en.png
+!/media/home-es.png
+!/media/java-en.png
+!/media/java-es.png
