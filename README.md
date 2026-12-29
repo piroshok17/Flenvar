@@ -1,38 +1,32 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**Windows x64 · Rust · Alpha 4** &nbsp; / &nbsp; [Español](README.es.md) · [Microsoft sign-in and privacy](PRIVACY.md)
+**Private alpha 0.10.1 · Windows x64 · Rust** &nbsp; [Español](README.es.md) · [API access](API.md) · [Privacy](PRIVACY.md#privacy)
 
-Flenvar is an independent desktop launcher for Minecraft: Java Edition. It keeps worlds and settings separate for each instance and shares verified game files between installations.
+Flenvar is an independent desktop launcher for Minecraft: Java Edition. Players can keep a Vanilla world and a modded Fabric installation separate, each with its own saves, settings and memory limit.
 
-![Flenvar Alpha 4 home screen with Survival selected and separate Play and Installation controls](media/home-en.png)
+**A request for Minecraft service access has been submitted. Approval is pending.** Flenvar requires a valid session, Java Edition entitlement and player profile to launch the game. Local instance management works while signed out. This repository contains documentation and screenshots only.
 
-## Project status
+![Signed-out home screen showing Survival with the Snowy Taiga cover and separate game instances](media/home-en.png)
 
-The Windows application is in private testing. This repository contains screenshots and documentation. There is no public executable or source release here.
+## Why Flenvar requests access
 
-| Feature | Alpha 4 |
+When the player chooses to sign in, Microsoft handles authentication in the browser. Flenvar uses Xbox authorization to obtain a Minecraft session, check game ownership and retrieve the Java profile for direct launch. Minecraft is not bundled with Flenvar.
+
+The account checks have been tested with simulated responses. A full launch with a real account remains unverified. [See the exact requests, failure cases and test coverage](API.md).
+
+## In this build
+
+| Area | What players can do |
 | --- | --- |
-| Instances | Create, rename and switch profiles. Renaming an instance keeps its game folder. |
-| Vanilla | Check downloads, pause installation and reuse files that match Mojang’s metadata. |
-| Java | Detect local x64 runtimes or install Java 21 or 25 in Flenvar’s own directory. |
-| Languages | English, Spanish and Russian. Custom profile names stay unchanged. |
-| Microsoft sign-in | Implemented and tested with simulated responses. Live service access is pending. |
-| Direct launch | Java startup tested with a small test program. A full authenticated Minecraft session remains unverified. |
+| Installations | Check game files against Mojang metadata, reuse matching downloads and select Java 21 or 25. |
+| Fabric | Install the loader on supported versions, review dependencies and import compatible Modrinth packs into separate instances. |
+| Local content | Disable mods, check for updates and restore removed files from an instance’s trash. |
+| Personalization | Choose a cover, switch between English, Spanish and Russian, or opt into Discord Rich Presence. |
 
-Nahui Hardcore and Skyblock are example profiles. Mod loader installation is still in development.
+![Fabric catalog showing the performance pack and individual mod installation controls](media/mods-en.png)
 
-## Why Flenvar needs Minecraft API access
+Nahui Hardcore and Skyblock are example instances. The NeoForge label is a preset. This build installs Vanilla and Fabric only.
 
-When a player signs in, Flenvar needs to authenticate their Microsoft account through Xbox services, check their Java Edition entitlement and retrieve their Minecraft profile. The launcher requires a valid session, entitlement and profile before it starts a game. Players can manage instances without signing in.
-
-The player enters credentials in a Microsoft-hosted browser flow. Flenvar stores no Microsoft passwords or refresh tokens. [Read about session handling and local files](PRIVACY.md).
-
-## Java management
-
-The Java panel shows the required runtime, whether a compatible installation was found and the size of an optional private download. Users can select an existing executable without changing system-wide Java settings.
-
-![Java 25 panel with the runtime size and local file picker](media/java-en.png)
-
-Developed by [piroshok17](https://github.com/piroshok17). For public project questions, use [Issues](https://github.com/piroshok17/Flenvar/issues). Never post login codes, tokens or unredacted command lines.
+Maintained by [piroshok17](https://github.com/piroshok17). [Public questions](https://github.com/piroshok17/Flenvar/issues) are welcome. Never post login codes, tokens or process command lines.
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**

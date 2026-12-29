@@ -1,23 +1,26 @@
-# Flenvar · Alpha 4
+# Flenvar · Alpha 10.1
 
 [English](#privacy) · [Español](#privacidad) · [Home](README.md)
 
 ## Privacy
 
-This describes the design of the private Alpha 4 build. Live Microsoft sign-in is pending validation.
+
+This describes the design of the private Alpha 10.1 build. Live Microsoft sign-in is pending validation.
 
 - **Local data.** The application keeps profiles, Java paths, its WebView2 data, installation files, game directories and the public application ID under `%LOCALAPPDATA%\Flenvar\alpha-01`. Removing a profile keeps its game directory and shared downloads.
 - **Network requests.** Installation checks and downloads contact Mojang and Minecraft distribution services. The interface connects to the launcher on a temporary loopback port. It does not need a public web server.
+- **Optional services.** Fabric installation contacts Fabric Maven. Modrinth searches send the query and game version, and update checks can send a mod file hash. Images and downloads use the Modrinth CDN. If enabled, Discord Rich Presence shares activity, elapsed time, game version and loader with the local Discord client. Custom instance names and covers are omitted.
 - **Sign-in.** The player enters a device code on a Microsoft page. The Rust process requests Xbox authorization, a Minecraft session, Java Edition entitlements and the player profile. The launcher does not request the Microsoft password. It keeps session tokens in memory and does not persist refresh tokens.
 - **Launching.** The Minecraft access token is passed to the Java process as a command-line argument. Local tools with sufficient permissions may be able to read it. Do not share process command lines or unreviewed logs.
 - **Signing out.** Signing out or closing Flenvar discards its in-memory session. Browser sessions and a running game may remain active. Back up worlds before manually removing local data.
 
 ## Privacidad
 
-Este documento describe la Alpha 4 privada. Queda por validar el inicio de sesión real con Microsoft.
+Este documento describe la Alpha 10.1 privada. Queda por validar el inicio de sesión real con Microsoft.
 
 - **Datos locales.** Flenvar guarda los perfiles, las rutas de Java, los datos de WebView2, las descargas, las carpetas de juego y el identificador público de la aplicación en `%LOCALAPPDATA%\Flenvar\alpha-01`. Eliminar un perfil conserva sus mundos y las descargas compartidas.
 - **Conexiones.** Las comprobaciones y descargas usan los servicios de Mojang y Minecraft. La interfaz se comunica con el launcher en el propio equipo mediante un puerto temporal.
+- **Servicios opcionales.** La instalación de Fabric consulta su repositorio Maven. Las búsquedas de Modrinth envían el texto y la versión del juego. Comprobar actualizaciones puede enviar la huella de un mod. Las imágenes y descargas usan la red de distribución de Modrinth. Si activas Discord Rich Presence, Flenvar comunica al cliente de Discord la actividad, el tiempo transcurrido, la versión y el cargador. Omite nombres personalizados y portadas.
 - **Inicio de sesión.** El usuario introduce un código de dispositivo en una página de Microsoft. El proceso de Rust solicita autorización a Xbox, una sesión de Minecraft, la información de licencia y el perfil. Flenvar no pide la contraseña de Microsoft. Mantiene los tokens de sesión en memoria y no guarda tokens de renovación.
 - **Arranque.** Java recibe el token de Minecraft como argumento. Otras herramientas locales con permisos suficientes podrían leerlo. No compartas la línea de comandos ni registros sin revisarlos.
 - **Cierre de sesión.** Al salir de la cuenta o cerrar Flenvar se descarta la sesión del launcher. El navegador y una partida abierta pueden seguir activos. Guarda una copia de los mundos antes de borrar los datos locales.

@@ -1,36 +1,32 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**Windows x64 · Rust · Alpha 4** &nbsp; / &nbsp; [English](README.md) · [Privacidad](PRIVACY.md#privacidad)
+**Alpha privada 0.10.1 · Windows x64 · Rust** &nbsp; [English](README.md) · [Acceso a la API en inglés](API.md) · [Privacidad](PRIVACY.md#privacidad)
 
-Flenvar es un launcher independiente para Minecraft Java Edition. Cada instancia tiene su propia carpeta de mundos y ajustes. Las instalaciones comparten los archivos del juego que ya se han verificado.
+Flenvar es un launcher independiente para Minecraft: Java Edition. Puedes mantener una partida Vanilla y otra con mods de Fabric en instancias separadas, cada una con sus propios mundos, ajustes y límite de memoria.
 
-![Inicio de Flenvar con Supervivencia seleccionada](media/home-es.png)
+**La solicitud de acceso a los servicios de Minecraft está pendiente de resolución.** Para jugar se necesita una sesión válida, una licencia de Java Edition y un perfil de jugador. Puedes gestionar las instancias sin iniciar sesión. Este repositorio contiene únicamente documentación y capturas.
 
-## Estado del proyecto
+![Inicio sin sesión con la portada Taiga nevada y tres instancias independientes](media/home-es.png)
 
-La aplicación para Windows está en pruebas privadas. Este repositorio contiene la presentación y las capturas del proyecto. El ejecutable y el código fuente todavía no se distribuyen aquí.
+## Para qué se solicita acceso
 
-| Función | Alpha 4 |
+Cuando el jugador decide iniciar sesión, Microsoft gestiona la autenticación en el navegador. Flenvar utiliza la autorización de Xbox para obtener una sesión de Minecraft, comprobar la licencia y recuperar el perfil de Java Edition antes de iniciar el juego directamente. Flenvar no incluye una copia de Minecraft.
+
+Las pruebas de cuenta usan respuestas simuladas. Queda por verificar el arranque completo con una cuenta real. [Consultas, gestión de errores y pruebas en inglés](API.md).
+
+## Funciones de esta versión
+
+| Apartado | Funciones |
 | --- | --- |
-| Instancias | Puedes crear y editar perfiles. Cambiarles el nombre conserva la carpeta de juego. |
-| Vanilla | Comprueba los archivos con los datos de Mojang, permite pausar la instalación y reutiliza los archivos válidos. |
-| Java | Detecta copias locales de 64 bits y permite instalar Java 21 o 25 en una carpeta de Flenvar. |
-| Idiomas | Español, inglés y ruso. Los nombres personalizados se mantienen. |
-| Cuenta Microsoft | El flujo se ha probado con respuestas simuladas. El acceso real sigue pendiente. |
-| Arranque directo | El proceso de Java se ha probado con un programa de prueba. Falta validar una partida con una cuenta real. |
+| Instalación | Comprobar archivos con los metadatos de Mojang, reutilizar descargas y elegir Java 21 o 25. |
+| Fabric | Instalar el cargador en versiones compatibles, revisar dependencias e importar packs de Modrinth en instancias independientes. |
+| Contenido local | Desactivar mods, buscar actualizaciones y recuperar archivos de la papelera de cada instancia. |
+| Personalización | Cambiar portadas, elegir español, inglés o ruso y activar Discord Rich Presence de forma opcional. |
 
-Nahui Hardcore y Skyblock son perfiles de ejemplo. La instalación de cargadores de mods sigue en desarrollo.
+![Catálogo de Fabric con el pack de rendimiento y la instalación individual de mods](media/mods-es.png)
 
-## Acceso a los servicios de Minecraft
+Nahui Hardcore e Isla flotante son ejemplos. La etiqueta NeoForge corresponde a una plantilla. Esta versión solo instala Vanilla y Fabric.
 
-Flenvar necesita autenticar al usuario a través de Microsoft y Xbox, comprobar la licencia de Java Edition y obtener su perfil de Minecraft. Para iniciar el juego exige una sesión válida, una licencia y un perfil. La gestión de instancias está disponible sin iniciar sesión.
+Proyecto de [piroshok17](https://github.com/piroshok17). Para consultas públicas, usa [Issues](https://github.com/piroshok17/Flenvar/issues). Nunca publiques códigos de acceso, tokens ni líneas de comandos de procesos.
 
-## Gestión de Java
-
-El panel indica la versión necesaria, las instalaciones compatibles detectadas y el tamaño de la descarga opcional. Elegir un ejecutable local mantiene los ajustes de Java del sistema.
-
-![Panel de Java 25 con el selector de archivos](media/java-es.png)
-
-Desarrollado por [piroshok17](https://github.com/piroshok17). Para consultas públicas, usa [Issues](https://github.com/piroshok17/Flenvar/issues). Evita publicar códigos de acceso, tokens y líneas de comandos completas.
-
-**Producto independiente, sin aprobación ni afiliación con Mojang o Microsoft.**
+**PRODUCTO NO OFICIAL DE MINECRAFT. SIN APROBACIÓN NI AFILIACIÓN CON MOJANG O MICROSOFT.**
