@@ -1,12 +1,12 @@
-# Flenvar · Beta 4
+# Flenvar · 0.38.0 Closed Beta 12
 
 [English](#privacy) · [Español](#privacidad) · [Home](README.md)
 
 ## Privacy
 
+This describes the design of the Closed Beta 12 build. Full Minecraft sign-in remains unverified.
 
-This describes the design of the private Beta 4 build. Full Minecraft sign-in remains unverified.
-
+- **Appearance and favorites.** Favorites are stored locally. Saving a skin stores the pixels and model for that installation. Flenvar does not upload the skin to Minecraft or Discord. Unsaved drafts are held in memory until you close the launcher. Removing the preview leaves the original PNG untouched.
 - **Local data.** The application keeps profiles, Java paths, its WebView2 data, installation files, game directories and the public application ID under `%LOCALAPPDATA%\Flenvar\alpha-01`. Removing a profile keeps its game directory and shared downloads.
 - **Local reuse and destinations.** During installation, the launcher checks matching files under `%APPDATA%\.minecraft` and copies verified files to its cache. Server addresses are stored locally in plain text even when hidden on screen. Launch counts, durations and backups stay on this computer. Quick Play passes the destination to Java. The game can record it in logs. Discord presence excludes server addresses and world names.
 - **Activity and support.** Recent activity summarizes the last launch, duration and launch count per installation. Flenvar can inspect local game output, `latest.log` and recent client crash reports to classify failures. Review the support summary before copying it to the clipboard. Flenvar does not automatically send it. Opening the Discord invitation is a separate action from enabling Rich Presence.
@@ -18,8 +18,9 @@ This describes the design of the private Beta 4 build. Full Minecraft sign-in re
 
 ## Privacidad
 
-Este documento describe la Beta 4 privada. Queda por validar el inicio de sesión completo en Minecraft.
+Este documento describe la Beta 12 cerrada. Queda por validar el inicio de sesión completo en Minecraft.
 
+- **Personalización y favoritas.** Las favoritas se guardan en el equipo. Al guardar una skin, Flenvar conserva los píxeles y el modelo para esa instalación. No envía la skin a Minecraft ni a Discord. Los borradores quedan en memoria hasta cerrar el launcher. Quitar la vista previa conserva el PNG original.
 - **Datos locales.** Flenvar guarda los perfiles, las rutas de Java, los datos de WebView2, las descargas, las carpetas de juego y el identificador público de la aplicación en `%LOCALAPPDATA%\Flenvar\alpha-01`. Eliminar un perfil conserva sus mundos y las descargas compartidas.
 - **Archivos locales y destinos.** Al instalar, Flenvar comprueba archivos de `%APPDATA%\.minecraft` y copia los que coinciden a su caché. Las direcciones de servidores se guardan en texto plano aunque estén ocultas en pantalla. El historial de uso y las copias se mantienen en el equipo. Quick Play pasa el destino a Java y el juego podría registrarlo. Discord no recibe las direcciones ni los nombres de los mundos.
 - **Actividad y soporte.** La actividad reciente resume el último inicio, la duración y el número de arranques por instalación. Flenvar puede consultar la salida del juego, `latest.log` e informes de cierre recientes del cliente para clasificar fallos. Revisa el resumen de soporte antes de copiarlo al portapapeles. Flenvar no lo envía automáticamente. Abrir la invitación de Discord es independiente de activar Rich Presence.

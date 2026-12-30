@@ -1,6 +1,6 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.33.0 · Private Beta 4 · Windows x64 · Rust**
+**0.38.0 · Closed Beta 12 · Windows x64 · Rust**
 
 [Español](README.es.md) · [Minecraft API review](API.md) · [Privacy](PRIVACY.md#privacy) · [Discord](https://discord.gg/bPFFfw7MRw)
 
@@ -8,9 +8,19 @@ Flenvar is an independent launcher for Minecraft: Java Edition. Choose an instal
 
 **Can I download it?** The beta is private. This repository contains documentation and screenshots only.
 
-**Does sign-in work?** The last live test passed Microsoft and Xbox authorization. Minecraft returned HTTP 403 before checking the license. We have requested API access. A full launch with a licensed account still needs verification.
+**Can I play yet?** An authenticated launch is still unverified. In the last documented live test after the approval notice, Microsoft and Xbox authorization succeeded, but Minecraft rejected the app registration with HTTP 403 before checking ownership. [Verification status](API.md#verification-status).
 
 ![Flenvar home with the installation selector, Play and Continue](media/home-en.jpg)
+
+## New in Closed Beta 12
+
+- Search installations by name, version or loader. Star a favorite to filter the list or spot it in the top selector.
+- If the Java memory limit exceeds available RAM, **Play** lets you adjust the allocation before startup. You can retry a failed preflight check from the same panel.
+- In **Appearance**, drop a 64 × 64 PNG up to 1 MiB. Choose Classic or Slim, rotate the character and press **Walk**. Drafts last until you close Flenvar. Save each skin to its installation to keep it.
+
+![Local skin preview with Flenvar’s sample character](media/appearance-en.jpg)
+
+The skin changes only the Flenvar preview. Your Minecraft profile and in-game appearance stay the same.
 
 ## Installations and local saves
 
@@ -30,7 +40,7 @@ An **installation** groups a Minecraft version, loader, mods and settings. A **l
 | --- | --- |
 | ![Modrinth mods and pack import](media/mods-en.jpg) | ![Saved servers with addresses hidden](media/servers-en.jpg) |
 
-Browse Modrinth, import compatible `.mrpack` files or try Vanilla in isolation while keeping your mods and saves intact. The sidebar also links to resource packs, shaders and backups. On compatible versions, **Join** passes the selected server to Minecraft.
+Browse Modrinth, import compatible `.mrpack` files or try Vanilla in isolation while keeping your mods and saves intact. Find resource packs and shaders under **Mods → Installed** and backups under **Local saves → Backups**. On compatible versions, **Join** passes the selected server to Minecraft.
 
 ## Compatibility and support
 
@@ -39,5 +49,7 @@ Browse Modrinth, import compatible `.mrpack` files or try Vanilla in isolation w
 - The interface and optional Discord Rich Presence support English, Spanish, Russian, Brazilian Portuguese, French, German and Italian. Screenshots use sample data.
 
 Maintained by [piroshok17](https://github.com/piroshok17). [Report an issue](https://github.com/piroshok17/Flenvar/issues) with your version and steps to reproduce it. Keep credentials, sign-in codes, private addresses and raw logs out of public reports.
+
+To support development, star this repository or make a voluntary contribution on [Ko-fi](https://ko-fi.com/piroshok17_).
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**

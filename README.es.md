@@ -1,6 +1,6 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.33.0 · Beta 4 privada · Windows x64 · Rust**
+**0.38.0 · Beta cerrada 12 · Windows x64 · Rust**
 
 [English](README.md) · [Acceso a la API de Minecraft](API.md) · [Privacidad](PRIVACY.md#privacidad) · [Discord](https://discord.gg/bPFFfw7MRw)
 
@@ -8,9 +8,19 @@ Flenvar es un launcher independiente para Minecraft: Java Edition. Elige una ins
 
 **¿Dónde se descarga?** La beta es privada. Este repositorio contiene únicamente documentación y capturas.
 
-**¿Funciona el inicio de sesión?** En la última prueba real, Microsoft y Xbox autorizaron el acceso. Minecraft respondió con HTTP 403 antes de comprobar la licencia. Ya hemos solicitado acceso a la API. Queda por verificar el arranque completo con una cuenta con licencia.
+**¿Ya se puede jugar?** Falta confirmar el arranque con una cuenta con licencia. Tras el aviso de aprobación, Microsoft y Xbox autorizaron el acceso en la última prueba real documentada, pero Minecraft rechazó el registro de la aplicación con HTTP 403 antes de comprobar la licencia. [Estado de las pruebas](API.md#verification-status).
 
 ![Inicio de Flenvar con el selector de instalación y los botones Jugar y Continuar](media/home-es.jpg)
+
+## Novedades de la Beta 12
+
+- Busca instalaciones por nombre, versión o cargador. Marca tus favoritas con la estrella para filtrarlas o reconocerlas en el selector superior.
+- Si el máximo de RAM de Java supera la memoria disponible, **Jugar** te permite ajustar la asignación antes de arrancar. Si falla la comprobación previa, puedes reintentarla desde el mismo panel.
+- En **Personalización**, arrastra un PNG de 64 × 64 píxeles de hasta 1 MiB. Elige el modelo clásico o delgado, gira el personaje y pulsa **Caminar**. Los borradores duran hasta que cierres Flenvar. Guarda cada skin en su instalación para conservarla.
+
+![Vista previa local con el modelo de ejemplo de Flenvar](media/appearance-es.jpg)
+
+La skin solo cambia la vista previa de Flenvar. Tu perfil de Minecraft y la apariencia dentro del juego se mantienen.
 
 ## Instalaciones y partidas locales
 
@@ -30,7 +40,7 @@ Una **instalación** agrupa la versión de Minecraft, el cargador, los mods y lo
 | --- | --- |
 | ![Mods de Modrinth e importación de paquetes](media/mods-es.jpg) | ![Servidores con las direcciones ocultas](media/servers-es.jpg) |
 
-Explora Modrinth, importa archivos `.mrpack` compatibles o prueba Vanilla por separado sin tocar tus mods ni tus partidas. El menú lateral también da acceso a recursos, shaders y copias. En las versiones compatibles, **Entrar** indica a Minecraft a qué servidor conectarse.
+Explora Modrinth, importa archivos `.mrpack` compatibles o prueba Vanilla por separado sin tocar tus mods ni tus partidas. Encontrarás los recursos y shaders en **Mods → Instalados** y las copias en **Partidas locales → Copias**. En las versiones compatibles, **Entrar** indica a Minecraft a qué servidor conectarse.
 
 ## Compatibilidad y soporte
 
@@ -39,5 +49,7 @@ Explora Modrinth, importa archivos `.mrpack` compatibles o prueba Vanilla por se
 - La interfaz y la actividad opcional de Discord admiten español, inglés, ruso, portugués de Brasil, francés, alemán e italiano. Las capturas usan datos de ejemplo.
 
 Proyecto de [piroshok17](https://github.com/piroshok17). Al [comunicar un fallo](https://github.com/piroshok17/Flenvar/issues), indica la versión y los pasos para reproducirlo. Evita publicar credenciales, códigos de acceso, direcciones privadas o registros completos.
+
+Puedes apoyar el desarrollo con una estrella en GitHub o una aportación voluntaria en [Ko-fi](https://ko-fi.com/piroshok17_).
 
 **PRODUCTO NO OFICIAL DE MINECRAFT. SIN APROBACIÓN NI AFILIACIÓN CON MOJANG O MICROSOFT.**

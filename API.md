@@ -1,6 +1,6 @@
 # Minecraft service access
 
-[Flenvar 0.33.0 Beta 4](README.md) · [Session handling](PRIVACY.md#privacy)
+[Flenvar 0.38.0 Closed Beta 12](README.md) · [Session handling](PRIVACY.md#privacy)
 
 Flenvar is a Windows desktop client. The player initiates sign-in in the account menu. Browsing local installations and editing settings do not require a Minecraft session.
 
@@ -20,11 +20,16 @@ Flenvar is a Windows desktop client. The player initiates sign-in in the account
 
 ## Verification status
 
-The last reported live attempt reached Xbox authorization and returned HTTP 403 at `login_with_xbox`. The client stopped before calling either GET endpoint. The response alone does not identify the cause. The developer submitted an access request. Live access remains unverified.
+The developer received an approval notice for the reviewed batch on 30 December 2026. The notice did not identify an individual application ID. In the subsequent documented Windows test on version 0.35.1, Microsoft and Xbox authorization succeeded. Minecraft returned HTTP 403 at `login_with_xbox`. Flenvar classified the response as `INVALID_APP_REGISTRATION` and stopped before the entitlement and profile requests. This result says nothing about the player's license.
 
-### Beta 4 checks
+### Closed Beta 12 checks
 
-The Linux Rust test run recorded 68 passes, 0 failures and 6 ignored tests. Interface checks covered the header in seven languages at three widths and simulated Play across eight screens. They did not start Minecraft.
+| Check | Result |
+| --- | --- |
+| Rust suite on Linux | 78 passed, 0 failed, 6 ignored |
+| Desktop interface in Chromium | Installation filters and skin controls checked in seven languages at three window widths. Favorites persisted across reloads. Saved skins persisted after restart. |
+| Simulated preflight | A failed check could be retried. Low available RAM paused automatic startup and exposed the memory setting. |
+| Windows x64 | Cross-compiled. Live Minecraft sign-in and gameplay remain unverified in this build. |
 
 Launch diagnostics can check the selected Java 21 or 25 runtime and resolve the main class with `--dry-run`. The optional graphics check uses LWJGL to request a hidden OpenGL 3.3 context without loading Minecraft, mods or account data. A successful check does not establish game compatibility.
 
