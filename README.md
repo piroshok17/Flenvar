@@ -1,35 +1,43 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**Private alpha 0.24.0 · Windows x64 · Rust** &nbsp; [Español](README.es.md) · [Minecraft API review](API.md) · [Privacy](PRIVACY.md#privacy)
+**0.33.0 · Private Beta 4 · Windows x64 · Rust**
 
-Flenvar is an independent desktop launcher for Minecraft: Java Edition. Each instance has its own worlds, mods, memory limit and window settings. The launcher prepares Java and game files and starts Java directly.
+[Español](README.es.md) · [Minecraft API review](API.md) · [Privacy](PRIVACY.md#privacy) · [Discord](https://discord.gg/bPFFfw7MRw)
 
-**Sign-in status.** We have requested access to Minecraft services. The last reported live attempt returned HTTP 403 at the Minecraft session exchange, before the license check. We have yet to verify a full launch with an eligible account. This public repository contains documentation and screenshots only.
+Flenvar is an independent launcher for Minecraft: Java Edition. Choose an installation in the top bar and press **Play** from any screen. Flenvar prepares the game files and calls Java directly, without opening another launcher.
 
-![Signed-out Flenvar home screen with the active instance and Play button](media/home-en.png)
+**Can I download it?** The beta is private. This repository contains documentation and screenshots only.
 
-## What players can do
+**Does sign-in work?** The last live test passed Microsoft and Xbox authorization. Minecraft returned HTTP 403 before checking the license. We have requested API access. A full launch with a licensed account still needs verification.
 
-- **Prepare an instance.** Choose Vanilla or Fabric, set up Java 21 or 25 and reuse matching files from a local Minecraft installation. Forge and NeoForge support is experimental for 1.21.1.
-- **Scan offline.** Open Installation → Scan offline to see what Flenvar has cached, what can be copied from `.minecraft` and how much remains to download. The scan needs matching local metadata and leaves files untouched.
-- **Manage mods.** Browse Modrinth, import compatible packs and check dependencies. An isolated Vanilla test leaves the original mods and saves in place.
-- **Protect saves.** Import a copy, create a verified backup before launch or restore to a new folder.
-- **Choose a destination.** Quick Play can pass a selected world or saved server to compatible game versions. Launch requires a valid Microsoft session, Java Edition entitlement and player profile.
+![Flenvar home with the installation selector, Play and Continue](media/home-en.jpg)
 
-| Worlds | Saved servers |
+## Installations and local saves
+
+An **installation** groups a Minecraft version, loader, mods and settings. A **local save** is a world you play in that installation. For example, two worlds can share a Fabric setup while a separate Vanilla installation keeps its own saves.
+
+| Installations | Local saves |
 | --- | --- |
-| ![Per-world backup and play controls](media/worlds-en.png) | ![Server list with hidden addresses](media/servers-en.png) |
+| ![Switch installations without leaving the list](media/installations-en.jpg) | ![Search worlds and check version warnings](media/worlds-en.jpg) |
 
-## What we verified
+- Switch installations without returning to Home or losing your place in the list. **Play** opens the selected installation. Use a world's own button to go straight to that save on supported versions.
+- Check for version mismatches, back up a world before opening it or restore a copy to a new folder.
+- Open the clock to see the last launch, duration and launch count for each installation. Time includes loading and menus.
 
-Java 25 resolved both the Vanilla and Fabric entry classes for 26.1.2 in dry runs. These checks stop before the game opens. [Test results and API requests](API.md) explain the boundaries of that verification.
+## Mods and servers
 
-| Launch diagnostics | Fabric catalog |
+| Fabric catalog | Saved servers |
 | --- | --- |
-| ![Quick Java test without the full asset download](media/diagnostics-en.png) | ![Fabric installation controls](media/mods-en.png) |
+| ![Modrinth mods and pack import](media/mods-en.jpg) | ![Saved servers with addresses hidden](media/servers-en.jpg) |
 
-The screenshots use sample data. The interface supports English, Spanish and Russian.
+Browse Modrinth, import compatible `.mrpack` files or try Vanilla in isolation while keeping your mods and saves intact. The sidebar also links to resource packs, shaders and backups. On compatible versions, **Join** passes the selected server to Minecraft.
 
-Maintained by [piroshok17](https://github.com/piroshok17). [Report an issue](https://github.com/piroshok17/Flenvar/issues) without credentials, device codes, private addresses or raw logs.
+## Compatibility and support
+
+- Vanilla and Fabric with Java 21 or 25 as required. Forge and NeoForge support is experimental for 1.21.1.
+- [Launch diagnostics](API.md#verification-status) can test Java and graphics before sign-in. These checks stop before gameplay.
+- The interface and optional Discord Rich Presence support English, Spanish, Russian, Brazilian Portuguese, French, German and Italian. Screenshots use sample data.
+
+Maintained by [piroshok17](https://github.com/piroshok17). [Report an issue](https://github.com/piroshok17/Flenvar/issues) with your version and steps to reproduce it. Keep credentials, sign-in codes, private addresses and raw logs out of public reports.
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
