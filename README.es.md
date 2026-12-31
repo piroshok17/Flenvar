@@ -1,6 +1,6 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.38.0 · Beta cerrada 12 · Windows x64 · Rust**
+**0.42.0 · Beta cerrada 16 · Windows x64 · Rust**
 
 [English](README.md) · [Acceso a la API de Minecraft](API.md) · [Privacidad](PRIVACY.md#privacidad) · [Discord](https://discord.gg/bPFFfw7MRw)
 
@@ -12,7 +12,13 @@ Flenvar es un launcher independiente para Minecraft: Java Edition. Elige una ins
 
 ![Inicio de Flenvar con el selector de instalación y los botones Jugar y Continuar](media/home-es.jpg)
 
-## Novedades de la Beta 12
+## Cuentas de Flenvar
+
+Si tienes una invitación, pulsa **Crear cuenta** y confirma el correo con el código que recibas. Puedes guardar en tu perfil la skin de vista previa, el idioma y las preferencias de Discord. Para jugar siguen siendo necesarios el inicio de sesión de Microsoft y una licencia de Minecraft.
+
+En la Beta 16, con la sesión cerrada, pulsa **¿Olvidaste tu contraseña?**. Introduce el código del correo y una contraseña nueva. Vuelve a entrar en Flenvar. La contraseña de Microsoft se mantiene. Nunca publiques códigos ni invitaciones en Discord o GitHub.
+
+## Herramientas de instalación
 
 - Busca instalaciones por nombre, versión o cargador. Marca tus favoritas con la estrella para filtrarlas o reconocerlas en el selector superior.
 - Si el máximo de RAM de Java supera la memoria disponible, **Jugar** te permite ajustar la asignación antes de arrancar. Si falla la comprobación previa, puedes reintentarla desde el mismo panel.
