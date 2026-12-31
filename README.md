@@ -1,6 +1,6 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.47.0 · Closed Beta 21 · Windows x64 · Rust**
+**0.50.0 · Closed Beta 24 · Windows x64 · Rust**
 
 [Español](README.es.md) · [Minecraft API review](API.md) · [Privacy](PRIVACY.md#privacy) · [Discord](https://discord.gg/bPFFfw7MRw)
 
@@ -9,6 +9,14 @@ Flenvar is an independent launcher for Minecraft: Java Edition. Choose an instal
 **Can I download it?** The beta is private. This repository contains documentation and screenshots only.
 
 **Can I play yet?** An authenticated launch is still unverified. In the last documented live test after the approval notice, Microsoft and Xbox authorization succeeded, but Minecraft rejected the app registration with HTTP 403 before checking ownership. [Verification status](API.md#verification-status).
+
+## What’s new in 0.50.0
+
+Open **My worlds** on Home to see saves for the active installation. Press **Ctrl+F** and combine words from the world name, folder, version or game mode. Accents are optional. Press **Esc** in the search box to clear the filters. If reading the folder fails, retry without leaving the page.
+
+In Appearance, **Discard changes** restores the previous skin without deleting your local copy. After previewing a profile skin, choose **Back to local skin** to return to the saved one.
+
+Screenshots below may show an earlier beta.
 
 ![Flenvar home with the installation selector, Play and Continue](media/home-en.jpg)
 
