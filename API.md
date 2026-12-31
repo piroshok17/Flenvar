@@ -1,6 +1,6 @@
 # Minecraft service access
 
-[Flenvar 0.47.0 Closed Beta 21](README.md) · [Session handling](PRIVACY.md#privacy)
+[Flenvar 0.50.0 Closed Beta 24](README.md) · [Session handling](PRIVACY.md#privacy)
 
 Flenvar is a Windows desktop client. The player initiates sign-in in the account menu. Browsing local installations and editing settings do not require a Minecraft session.
 
@@ -20,17 +20,17 @@ Flenvar is a Windows desktop client. The player initiates sign-in in the account
 
 ## Verification status
 
-The developer received an approval notice for the reviewed batch on 30 December 2026. The notice did not identify an individual application ID. In the subsequent documented Windows test on version 0.39.0, Microsoft and Xbox authorization succeeded. Minecraft returned HTTP 403 at `login_with_xbox`. Flenvar classified the response as `INVALID_APP_REGISTRATION` and stopped before the entitlement and profile requests. This result says nothing about the player's license.
+The developer received an approval notice for the reviewed batch on 30 December 2026. The notice did not identify an individual application ID. In the latest documented Windows test on version 0.47.0 (31 December 2026), Microsoft and Xbox authorization succeeded. Minecraft returned HTTP 403 at `login_with_xbox`. Flenvar classified the response as `INVALID_APP_REGISTRATION` and stopped before the entitlement and profile requests. This result says nothing about the player's license.
 
-### Closed Beta 21 checks
+### Closed Beta 24 checks
 
 The Flenvar profile and password reset flow are separate from Microsoft authorization. Recovery was tested with simulated responses.
 
 | Check | Result |
 | --- | --- |
-| Rust suite on Linux | 78 passed, 0 failed, 6 ignored |
-| Desktop interface in Chromium | Installation filters and skin controls checked in seven languages at three window widths. Favorites persisted across reloads. Saved skins persisted after restart. |
-| Simulated preflight | A failed check could be retried. Low available RAM paused automatic startup and exposed the memory setting. |
+| Rust suite on Linux | 101 passed, 0 failed, 6 ignored |
+| Desktop interface in Chromium | Checked world search, late responses, retry, keyboard controls and saved skins after restart. The layout check covered seven languages at seven viewport sizes. |
+| Simulated account flows | Checked registration, recovery, tester controls and the application registration error. |
 | Windows x64 | Cross-compiled. Live Minecraft sign-in and gameplay remain unverified in this build. |
 
 Launch diagnostics can check the selected Java 21 or 25 runtime and resolve the main class with `--dry-run`. The optional graphics check uses LWJGL to request a hidden OpenGL 3.3 context without loading Minecraft, mods or account data. A successful check does not establish game compatibility.
@@ -41,13 +41,13 @@ Windows GPU validation and an authenticated launch through the main menu, a test
 
 | Alpha 24 check | Result | Scope |
 | --- | --- | --- |
-| Rust tests | 101 passed on Linux, 6 ignored | Includes simulated authentication, rejection of missing entitlements and argument checks with a test Java program. |
+| Rust tests | 62 passed on Linux | Includes simulated authentication, rejection of missing entitlements and argument checks with a test Java program. |
 | Java 25 with 26.1.2 | Exit 0 for Vanilla and Fabric | Java resolved both main classes using real libraries and `--dry-run`. No gameplay or rendering occurred. |
 | Local file reuse | 61 Vanilla files and 7 additional Fabric files | A prepared test directory supplied all startup files for the quick check. A full installation still needs game assets. |
 | Windows x64 | Cross-compiled | Full Windows gameplay and multiplayer with an authenticated account remain unverified. |
 
 ## Reviewing a sign-in error
 
-Beta 21 records the public client ID used at the start of the attempt, whether it matches the bundled ID, the sign-in flow and stages returning HTTP 200. If Minecraft reports an invalid app registration, **Prepare support request** previews a local English draft. Nothing is sent automatically. Restoring the built-in ID clears saved Microsoft credentials after confirmation. Authenticated gameplay remains unverified.
+Flenvar records the public client ID used at the start of the attempt, whether it matches the bundled ID, the sign-in flow and stages returning HTTP 200. If Minecraft reports an invalid app registration, **Prepare support request** previews a local English draft. Nothing is sent automatically. Restoring the built-in ID clears saved Microsoft credentials after confirmation. Authenticated gameplay remains unverified.
 
 The account panel shows the failed service stage and HTTP status when available. The copyable summary for a session exchange refusal includes the public application ID. It omits passwords, device codes and session tokens. Never post raw game command lines, logs or credentials in an issue.
