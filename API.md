@@ -1,6 +1,6 @@
 # Minecraft service access
 
-[Flenvar 0.45.0 Closed Beta 19](README.md) · [Session handling](PRIVACY.md#privacy)
+[Flenvar 0.46.0 Closed Beta 20](README.md) · [Session handling](PRIVACY.md#privacy)
 
 Flenvar is a Windows desktop client. The player initiates sign-in in the account menu. Browsing local installations and editing settings do not require a Minecraft session.
 
@@ -22,7 +22,7 @@ Flenvar is a Windows desktop client. The player initiates sign-in in the account
 
 The developer received an approval notice for the reviewed batch on 30 December 2026. The notice did not identify an individual application ID. In the subsequent documented Windows test on version 0.39.0, Microsoft and Xbox authorization succeeded. Minecraft returned HTTP 403 at `login_with_xbox`. Flenvar classified the response as `INVALID_APP_REGISTRATION` and stopped before the entitlement and profile requests. This result says nothing about the player's license.
 
-### Closed Beta 19 checks\n\nThe Flenvar profile and password reset flow are separate from Microsoft authorization. Recovery was tested with simulated responses.
+### Closed Beta 20 checks\n\nThe Flenvar profile and password reset flow are separate from Microsoft authorization. Recovery was tested with simulated responses.
 
 | Check | Result |
 | --- | --- |
