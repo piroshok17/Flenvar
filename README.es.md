@@ -1,6 +1,6 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.45.0 · Beta cerrada 19 · Windows x64 · Rust**
+**0.46.0 · Beta cerrada 20 · Windows x64 · Rust**
 
 [English](README.md) · [Acceso a la API de Minecraft](API.md) · [Privacidad](PRIVACY.md#privacidad) · [Discord](https://discord.gg/bPFFfw7MRw)
 
@@ -19,6 +19,10 @@ Si tienes una invitación, pulsa **Crear cuenta** y confirma el correo con el c�
 Con la sesión cerrada, pulsa **¿Olvidaste tu contraseña?**. Introduce el código del correo y una contraseña nueva. Vuelve a entrar en Flenvar. La contraseña de Microsoft se mantiene. Nunca publiques códigos ni invitaciones en Discord o GitHub.
 
 En **Cuentas → Cambiar nombre** puedes editar tu usuario de Flenvar. Se conservan el correo y la identidad de Minecraft. El propietario puede buscar testers y suspender o reactivar su acceso a la nube sin borrar perfiles ni instalaciones locales. El panel del propietario reúne testers, historial e invitaciones. Los contadores indican el acceso de todos los testers, incluso al buscar por nombre.
+
+## Skin del perfil
+
+Al iniciar sesión, Personalización carga la skin de Flenvar y su modelo de brazos. Las skins locales y los borradores tienen prioridad. Elige Clásico o Slim y pulsa **Actualizar skin del perfil** para conservar el cambio en tu cuenta. **Quitar skin local** vuelve a mostrar la skin del perfil sin borrar el PNG original.
 
 ## Armario local
 
