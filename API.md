@@ -1,6 +1,6 @@
 # Minecraft service access
 
-[Flenvar 0.43.0 Closed Beta 17](README.md) · [Session handling](PRIVACY.md#privacy)
+[Flenvar 0.44.0 Closed Beta 18](README.md) · [Session handling](PRIVACY.md#privacy)
 
 Flenvar is a Windows desktop client. The player initiates sign-in in the account menu. Browsing local installations and editing settings do not require a Minecraft session.
 
@@ -22,7 +22,7 @@ Flenvar is a Windows desktop client. The player initiates sign-in in the account
 
 The developer received an approval notice for the reviewed batch on 30 December 2026. The notice did not identify an individual application ID. In the subsequent documented Windows test on version 0.39.0, Microsoft and Xbox authorization succeeded. Minecraft returned HTTP 403 at `login_with_xbox`. Flenvar classified the response as `INVALID_APP_REGISTRATION` and stopped before the entitlement and profile requests. This result says nothing about the player's license.
 
-### Closed Beta 17 checks\n\nThe Flenvar profile and password reset flow are separate from Microsoft authorization. Recovery was tested with simulated responses.
+### Closed Beta 18 checks\n\nThe Flenvar profile and password reset flow are separate from Microsoft authorization. Recovery was tested with simulated responses.
 
 | Check | Result |
 | --- | --- |
@@ -39,7 +39,7 @@ Windows GPU validation and an authenticated launch through the main menu, a test
 
 | Alpha 24 check | Result | Scope |
 | --- | --- | --- |
-| Rust tests | 94 passed on Linux, 6 ignored | Includes simulated authentication, rejection of missing entitlements and argument checks with a test Java program. |
+| Rust tests | 96 passed on Linux, 6 ignored | Includes simulated authentication, rejection of missing entitlements and argument checks with a test Java program. |
 | Java 25 with 26.1.2 | Exit 0 for Vanilla and Fabric | Java resolved both main classes using real libraries and `--dry-run`. No gameplay or rendering occurred. |
 | Local file reuse | 61 Vanilla files and 7 additional Fabric files | A prepared test directory supplied all startup files for the quick check. A full installation still needs game assets. |
 | Windows x64 | Cross-compiled | Full Windows gameplay and multiplayer with an authenticated account remain unverified. |
