@@ -1,6 +1,6 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.42.0 · Closed Beta 16 · Windows x64 · Rust**
+**0.43.0 · Closed Beta 17 · Windows x64 · Rust**
 
 [Español](README.es.md) · [Minecraft API review](API.md) · [Privacy](PRIVACY.md#privacy) · [Discord](https://discord.gg/bPFFfw7MRw)
 
@@ -16,7 +16,9 @@ Flenvar is an independent launcher for Minecraft: Java Edition. Choose an instal
 
 With an invitation, choose **Create account** and enter the verification code sent to your email. A tester account lets you save a preview skin, language and Discord preferences to your profile. Microsoft sign-in and a Minecraft license are still required to play.
 
-In Beta 16, select **Forgot your password?** while signed out. Enter the email code and a new password, then sign in again. This resets only your Flenvar password. Never post invitation or email codes in issues or Discord.
+Select **Forgot your password?** while signed out. Enter the email code and a new password, then sign in again. This resets only your Flenvar password. Never post invitation or email codes in issues or Discord.
+
+Select **Rename** in your account to change your Flenvar username. Your email and Minecraft identity stay the same. The owner can search tester profiles and suspend or restore cloud access without deleting profiles or local installations.
 
 ## Installation tools
 
