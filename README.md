@@ -1,6 +1,6 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.45.0 · Closed Beta 19 · Windows x64 · Rust**
+**0.46.0 · Closed Beta 20 · Windows x64 · Rust**
 
 [Español](README.es.md) · [Minecraft API review](API.md) · [Privacy](PRIVACY.md#privacy) · [Discord](https://discord.gg/bPFFfw7MRw)
 
@@ -19,6 +19,10 @@ With an invitation, choose **Create account** and enter the verification code se
 Select **Forgot your password?** while signed out. Enter the email code and a new password, then sign in again. This resets only your Flenvar password. Never post invitation or email codes in issues or Discord.
 
 Select **Rename** in your account to change your Flenvar username. Your email and Minecraft identity stay the same. The owner can search tester profiles and suspend or restore cloud access without deleting profiles or local installations. The owner panel groups tester access, action history and invitations. Counts show access status across all testers, even when searching by name.
+
+## Profile skins
+
+On sign-in, Appearance loads your Flenvar skin and arm model unless the installation has its own skin or an unsaved draft. Select Classic or Slim and **Update profile skin** to save that choice across devices. **Remove local skin** returns to the profile preview without deleting your original PNG.
 
 ## Local wardrobe
 
