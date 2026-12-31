@@ -1,6 +1,6 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.46.0 · Beta cerrada 20 · Windows x64 · Rust**
+**0.47.0 · Beta cerrada 21 · Windows x64 · Rust**
 
 [English](README.md) · [Acceso a la API de Minecraft](API.md) · [Privacidad](PRIVACY.md#privacidad) · [Discord](https://discord.gg/bPFFfw7MRw)
 
