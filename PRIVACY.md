@@ -1,10 +1,12 @@
-# Flenvar · 0.44.0 Closed Beta 18
+# Flenvar · 0.45.0 Closed Beta 19
 
 [English](#privacy) · [Español](#privacidad) · [Home](README.md)
 
 ## Privacy
 
-This describes the design of the Closed Beta 18 build. Full Minecraft sign-in remains unverified.
+Local wardrobe copies persist on this Windows profile after sign-out. Remove a copy from the wardrobe to delete it locally. Uploading a skin to a Flenvar account is a separate action.
+
+This describes the design of the Closed Beta 19 build. Full Minecraft sign-in remains unverified.
 
 - **Appearance and favorites.** Favorites are stored locally. Saving a skin stores the pixels and model for that installation. Flenvar does not upload the skin to Minecraft or Discord. Unsaved drafts are held in memory until you close the launcher. Removing the preview leaves the original PNG untouched.
 - **Local data.** The application keeps profiles, Java paths, its WebView2 data, installation files, game directories and the public application ID under `%LOCALAPPDATA%\Flenvar\alpha-01`. Removing a profile keeps its game directory and shared downloads.
@@ -19,7 +21,9 @@ This describes the design of the Closed Beta 18 build. Full Minecraft sign-in re
 
 ## Privacidad
 
-Este documento describe la Beta 18 cerrada. Queda por validar el inicio de sesión completo en Minecraft.
+Las copias del armario permanecen en el perfil de Windows al cerrar sesión. Puedes borrarlas desde el armario. Subir una skin a una cuenta de Flenvar es una acción independiente.
+
+Este documento describe la Beta 19 cerrada. Queda por validar el inicio de sesión completo en Minecraft.
 
 - **Personalización y favoritas.** Las favoritas se guardan en el equipo. Al guardar una skin, Flenvar conserva los píxeles y el modelo para esa instalación. No envía la skin a Minecraft ni a Discord. Los borradores quedan en memoria hasta cerrar el launcher. Quitar la vista previa conserva el PNG original.
 - **Datos locales.** Flenvar guarda los perfiles, las rutas de Java, los datos de WebView2, las descargas, las carpetas de juego y el identificador público de la aplicación en `%LOCALAPPDATA%\Flenvar\alpha-01`. Eliminar un perfil conserva sus mundos y las descargas compartidas.
