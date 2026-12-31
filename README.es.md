@@ -1,6 +1,6 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.38.0 · Beta cerrada 12 · Windows x64 · Rust**
+**0.50.0 · Beta cerrada 24 · Windows x64 · Rust**
 
 [English](README.md) · [Acceso a la API de Minecraft](API.md) · [Privacidad](PRIVACY.md#privacidad) · [Discord](https://discord.gg/bPFFfw7MRw)
 
@@ -10,9 +10,33 @@ Flenvar es un launcher independiente para Minecraft: Java Edition. Elige una ins
 
 **¿Ya se puede jugar?** Falta confirmar el arranque con una cuenta con licencia. Tras el aviso de aprobación, Microsoft y Xbox autorizaron el acceso en la última prueba real documentada, pero Minecraft rechazó el registro de la aplicación con HTTP 403 antes de comprobar la licencia. [Estado de las pruebas](API.md#verification-status).
 
+## Novedades de la 0.50.0
+
+En Inicio, pulsa **Mis mundos** para ver las partidas de la instalación activa. Con **Ctrl+F** puedes combinar palabras del nombre, la carpeta, la versión o el modo de juego. Puedes omitir las tildes. Pulsa **Esc** en el buscador para limpiar los filtros. Si falla la lectura de la carpeta, puedes reintentarlo desde la misma pantalla.
+
+En Personalización, **Descartar cambios** recupera la skin anterior sin borrar la copia guardada. Después de probar la del perfil, pulsa **Volver a la skin local** para recuperar la de la instalación.
+
+Las capturas pueden corresponder a una beta anterior.
+
 ![Inicio de Flenvar con el selector de instalación y los botones Jugar y Continuar](media/home-es.jpg)
 
-## Novedades de la Beta 12
+## Cuentas de Flenvar
+
+Si tienes una invitación, pulsa **Crear cuenta** y confirma el correo con el código que recibas. Puedes guardar en tu perfil la skin de vista previa, el idioma y las preferencias de Discord. Para jugar siguen siendo necesarios el inicio de sesión de Microsoft y una licencia de Minecraft.
+
+Con la sesión cerrada, pulsa **¿Olvidaste tu contraseña?**. Introduce el código del correo y una contraseña nueva. Vuelve a entrar en Flenvar. La contraseña de Microsoft se mantiene. Nunca publiques códigos ni invitaciones en Discord o GitHub.
+
+En **Cuentas → Cambiar nombre** puedes editar tu usuario de Flenvar. Se conservan el correo y la identidad de Minecraft. El propietario puede buscar testers y suspender o reactivar su acceso a la nube sin borrar perfiles ni instalaciones locales. El panel del propietario reúne testers, historial e invitaciones. Los contadores indican el acceso de todos los testers, incluso al buscar por nombre.
+
+## Skin del perfil
+
+Al iniciar sesión, Personalización carga la skin de Flenvar y su modelo de brazos. Las skins locales y los borradores tienen prioridad. Elige Clásico o Slim y pulsa **Actualizar skin del perfil** para conservar el cambio en tu cuenta. **Quitar skin local** vuelve a mostrar la skin del perfil sin borrar el PNG original.
+
+## Armario local
+
+Abre **Personalización**, importa un PNG de 64 × 64, elige el modelo y pulsa **Armario local → Guardar copia**. Puedes guardar 24 skins, marcar favoritas y exportar texturas en PNG. Elige una miniatura para probarla y guarda la selección en la instalación actual. Las copias siguen disponibles para las demás cuentas de Flenvar del mismo usuario de Windows al cerrar sesión.
+
+## Herramientas de instalación
 
 - Busca instalaciones por nombre, versión o cargador. Marca tus favoritas con la estrella para filtrarlas o reconocerlas en el selector superior.
 - Si el máximo de RAM de Java supera la memoria disponible, **Jugar** te permite ajustar la asignación antes de arrancar. Si falla la comprobación previa, puedes reintentarla desde el mismo panel.
