@@ -1,6 +1,6 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.44.0 · Beta cerrada 18 · Windows x64 · Rust**
+**0.45.0 · Beta cerrada 19 · Windows x64 · Rust**
 
 [English](README.md) · [Acceso a la API de Minecraft](API.md) · [Privacidad](PRIVACY.md#privacidad) · [Discord](https://discord.gg/bPFFfw7MRw)
 
@@ -19,6 +19,10 @@ Si tienes una invitación, pulsa **Crear cuenta** y confirma el correo con el c�
 Con la sesión cerrada, pulsa **¿Olvidaste tu contraseña?**. Introduce el código del correo y una contraseña nueva. Vuelve a entrar en Flenvar. La contraseña de Microsoft se mantiene. Nunca publiques códigos ni invitaciones en Discord o GitHub.
 
 En **Cuentas → Cambiar nombre** puedes editar tu usuario de Flenvar. Se conservan el correo y la identidad de Minecraft. El propietario puede buscar testers y suspender o reactivar su acceso a la nube sin borrar perfiles ni instalaciones locales. El panel del propietario reúne testers, historial e invitaciones. Los contadores indican el acceso de todos los testers, incluso al buscar por nombre.
+
+## Armario local
+
+Abre **Personalización**, importa un PNG de 64 × 64, elige el modelo y pulsa **Armario local → Guardar copia**. Puedes guardar 24 skins, marcar favoritas y exportar texturas en PNG. Elige una miniatura para probarla y guarda la selección en la instalación actual. Las copias siguen disponibles para las demás cuentas de Flenvar del mismo usuario de Windows al cerrar sesión.
 
 ## Herramientas de instalación
 
