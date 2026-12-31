@@ -1,6 +1,6 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.44.0 · Closed Beta 18 · Windows x64 · Rust**
+**0.45.0 · Closed Beta 19 · Windows x64 · Rust**
 
 [Español](README.es.md) · [Minecraft API review](API.md) · [Privacy](PRIVACY.md#privacy) · [Discord](https://discord.gg/bPFFfw7MRw)
 
@@ -19,6 +19,10 @@ With an invitation, choose **Create account** and enter the verification code se
 Select **Forgot your password?** while signed out. Enter the email code and a new password, then sign in again. This resets only your Flenvar password. Never post invitation or email codes in issues or Discord.
 
 Select **Rename** in your account to change your Flenvar username. Your email and Minecraft identity stay the same. The owner can search tester profiles and suspend or restore cloud access without deleting profiles or local installations. The owner panel groups tester access, action history and invitations. Counts show access status across all testers, even when searching by name.
+
+## Local wardrobe
+
+Open **Appearance**, import a 64 × 64 PNG, select the model and use **Local wardrobe → Save copy**. Keep up to 24 skins, star favorites or export a texture as PNG. Select a thumbnail to preview it, then save for the current installation. Copies remain available across Flenvar accounts for the same Windows user after sign-out.
 
 ## Installation tools
 
