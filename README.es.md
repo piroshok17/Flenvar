@@ -1,6 +1,6 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.47.0 · Beta cerrada 21 · Windows x64 · Rust**
+**0.50.0 · Beta cerrada 24 · Windows x64 · Rust**
 
 [English](README.md) · [Acceso a la API de Minecraft](API.md) · [Privacidad](PRIVACY.md#privacidad) · [Discord](https://discord.gg/bPFFfw7MRw)
 
@@ -9,6 +9,14 @@ Flenvar es un launcher independiente para Minecraft: Java Edition. Elige una ins
 **¿Dónde se descarga?** La beta es privada. Este repositorio contiene únicamente documentación y capturas.
 
 **¿Ya se puede jugar?** Falta confirmar el arranque con una cuenta con licencia. Tras el aviso de aprobación, Microsoft y Xbox autorizaron el acceso en la última prueba real documentada, pero Minecraft rechazó el registro de la aplicación con HTTP 403 antes de comprobar la licencia. [Estado de las pruebas](API.md#verification-status).
+
+## Novedades de la 0.50.0
+
+En Inicio, pulsa **Mis mundos** para ver las partidas de la instalación activa. Con **Ctrl+F** puedes combinar palabras del nombre, la carpeta, la versión o el modo de juego. Puedes omitir las tildes. Pulsa **Esc** en el buscador para limpiar los filtros. Si falla la lectura de la carpeta, puedes reintentarlo desde la misma pantalla.
+
+En Personalización, **Descartar cambios** recupera la skin anterior sin borrar la copia guardada. Después de probar la del perfil, pulsa **Volver a la skin local** para recuperar la de la instalación.
+
+Las capturas pueden corresponder a una beta anterior.
 
 ![Inicio de Flenvar con el selector de instalación y los botones Jugar y Continuar](media/home-es.jpg)
 
