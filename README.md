@@ -4,7 +4,7 @@
 
 [Español](README.es.md) · [Minecraft API review](API.md) · [Privacy](PRIVACY.md#privacy) · [Discord](https://discord.gg/bPFFfw7MRw)
 
-[**Windows x64 installer**](https://github.com/piroshok17/Flenvar/raw/refs/heads/main/downloads/Flenvar-Setup-0.65.5-Windows-x64.exe) · [ZIP 0.65.4](https://github.com/piroshok17/Flenvar/raw/refs/heads/main/downloads/Flenvar-0.65.4-Portable-Windows-x64.zip) · [SHA-256](#sha-256)
+[**Windows x64 installer**](https://github.com/piroshok17/Flenvar/raw/refs/heads/main/downloads/Flenvar-Setup-0.65.5-Windows-x64.exe) · [ZIP](https://github.com/piroshok17/Flenvar/raw/refs/heads/main/downloads/Flenvar-0.65.5-Portable-Windows-x64.zip) · [SHA-256](#sha-256)
 
 Flenvar is an independent launcher for Minecraft Java Edition. Manage installations, import saves, organize mods and preview skins without an invitation. A Flenvar account is optional. Cloud profiles remain invite-only.
 
@@ -25,13 +25,13 @@ Flenvar is an independent launcher for Minecraft Java Edition. Manage installati
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\Flenvar-Setup-0.65.5-Windows-x64.exe
-Get-FileHash -Algorithm SHA256 .\Flenvar-0.65.4-Portable-Windows-x64.zip
+Get-FileHash -Algorithm SHA256 .\Flenvar-0.65.5-Portable-Windows-x64.zip
 ```
 
 - EXE `cba830e61a23a74478484f783bf931b3ce3a3ea85891fb287606c713f05a815d`
-- ZIP 0.65.4 `61eeab3a845c016b2459233bcf8c1eb4853042630af7eede53fe91da353e86a3`
+- ZIP `0ea031be72d884368181f3c140dc6cdb8a5aa9df815b830025a4bf5d4a71fb17`
 
-In **About**, you can turn off the startup check on GitHub. When a newer version is available, choose **Download installer**. Flenvar checks the SHA-256 and opens the folder. Close the launcher before running the file. To keep using the ZIP, the available ZIP is still 0.65.4.
+In **About**, you can turn off the startup check on GitHub. When a newer version is available, choose **Download installer**. Flenvar checks the SHA-256 and opens the folder. Close the launcher before running the file. To keep using the ZIP, download the new archive here.
 
 Screenshots below may show an earlier beta.
 

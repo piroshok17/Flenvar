@@ -4,7 +4,7 @@
 
 [English](README.md) · [Acceso a la API de Minecraft](API.md) · [Privacidad](PRIVACY.md#privacidad) · [Discord](https://discord.gg/bPFFfw7MRw)
 
-[**Instalador para Windows x64**](https://github.com/piroshok17/Flenvar/raw/refs/heads/main/downloads/Flenvar-Setup-0.65.5-Windows-x64.exe) · [ZIP 0.65.4](https://github.com/piroshok17/Flenvar/raw/refs/heads/main/downloads/Flenvar-0.65.4-Portable-Windows-x64.zip) · [SHA-256](#sha-256)
+[**Instalador para Windows x64**](https://github.com/piroshok17/Flenvar/raw/refs/heads/main/downloads/Flenvar-Setup-0.65.5-Windows-x64.exe) · [ZIP](https://github.com/piroshok17/Flenvar/raw/refs/heads/main/downloads/Flenvar-0.65.5-Portable-Windows-x64.zip) · [SHA-256](#sha-256)
 
 Flenvar es un launcher independiente para Minecraft Java Edition. Puedes gestionar instalaciones, importar partidas, organizar mods y probar skins sin invitación. La cuenta de Flenvar es opcional y el acceso a la nube sigue por invitación.
 
@@ -25,13 +25,13 @@ Flenvar es un launcher independiente para Minecraft Java Edition. Puedes gestion
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\Flenvar-Setup-0.65.5-Windows-x64.exe
-Get-FileHash -Algorithm SHA256 .\Flenvar-0.65.4-Portable-Windows-x64.zip
+Get-FileHash -Algorithm SHA256 .\Flenvar-0.65.5-Portable-Windows-x64.zip
 ```
 
 - EXE `cba830e61a23a74478484f783bf931b3ce3a3ea85891fb287606c713f05a815d`
-- ZIP 0.65.4 `61eeab3a845c016b2459233bcf8c1eb4853042630af7eede53fe91da353e86a3`
+- ZIP `0ea031be72d884368181f3c140dc6cdb8a5aa9df815b830025a4bf5d4a71fb17`
 
-En **Acerca de** puedes desactivar la consulta a GitHub al iniciar. Si hay una versión posterior, pulsa **Descargar instalador**. Flenvar compara el SHA-256 y abre la carpeta. Cierra el launcher antes de ejecutar el archivo. Para seguir usando el ZIP, la versión disponible en ZIP aún es la 0.65.4.
+En **Acerca de** puedes desactivar la consulta a GitHub al iniciar. Si hay una versión posterior, pulsa **Descargar instalador**. Flenvar compara el SHA-256 y abre la carpeta. Cierra el launcher antes de ejecutar el archivo. Para seguir usando el ZIP, descarga la nueva versión desde aquí.
 
 Las capturas pueden corresponder a una beta anterior.
 
