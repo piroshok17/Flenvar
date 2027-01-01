@@ -1,6 +1,6 @@
 # Minecraft service access
 
-[Flenvar 0.65.0 Public Beta 1](README.md) · [Session handling](PRIVACY.md#privacy)
+[Flenvar 0.65.4 Public Beta 1](README.md) · [Session handling](PRIVACY.md#privacy)
 
 Flenvar is a Windows desktop client. The player initiates sign-in in the account menu. Browsing local installations and editing settings do not require a Minecraft session.
 
@@ -26,11 +26,13 @@ Mojang Enforcement confirmed API access for the AppID on 31 December 2026. The H
 
 ### Public Beta 1 checks
 
+0.65.4 adds an installer and an optional update check. The installer and ZIP contain identical launcher bytes. The release panel was tested in Chromium with simulated GitHub replies. Windows upgrade and end-to-end update download validation are pending.
+
 The Flenvar profile and password reset flow are separate from Microsoft authorization. Recovery was tested with simulated responses.
 
 | Check | Result |
 | --- | --- |
-| Rust suite on Linux | 116 passed, 0 failed, 7 ignored |
+| Rust suite on Linux | 120 passed, 0 failed, 7 ignored |
 | Desktop interface in Chromium | Checked world search, late responses, retry, keyboard controls and saved skins after restart. Seven views were opened without a Flenvar login in each of the seven languages at 1240 × 750. |
 | Simulated account flows | Checked registration, recovery, tester controls and the application registration error. |
 | Windows x64 | Tested through the entitlement check with an unlicensed account. Profile retrieval, game launch and multiplayer still need a live test with a licensed account. |

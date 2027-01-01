@@ -1,29 +1,35 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.65.0 · Beta pública 1 · Windows x64 · Rust**
+**0.65.4 · Beta pública 1 · Windows x64 · Rust**
 
 [English](README.md) · [Acceso a la API de Minecraft](API.md) · [Privacidad](PRIVACY.md#privacidad) · [Discord](https://discord.gg/bPFFfw7MRw)
 
-[**Descargar Flenvar para Windows x64**](https://github.com/piroshok17/Flenvar/raw/refs/heads/main/downloads/Flenvar-0.65.0-Public-Beta-1-Windows-x64.zip) · [SHA-256](downloads/Flenvar-0.65.0-Public-Beta-1-Windows-x64.zip.sha256)
+[**Instalador para Windows x64**](https://github.com/piroshok17/Flenvar/raw/refs/heads/main/downloads/Flenvar-Setup-0.65.4-Windows-x64.exe) · [ZIP](https://github.com/piroshok17/Flenvar/raw/refs/heads/main/downloads/Flenvar-0.65.4-Portable-Windows-x64.zip) · [SHA-256](#sha-256)
 
 Flenvar es un launcher independiente para Minecraft Java Edition. Puedes gestionar instalaciones, importar partidas, organizar mods y probar skins sin invitación. La cuenta de Flenvar es opcional y el acceso a la nube sigue por invitación.
 
 > **Antes de descargar**  
-> Para jugar necesitas una cuenta Microsoft con licencia de Java Edition. El 1 de enero de 2027, Flenvar llegó a la comprobación de licencia en Windows (HTTP 200). La cuenta de prueba no tenía licencia de Java Edition y el proceso se detuvo antes de cargar el perfil. Falta probar el arranque con una cuenta con licencia. [Detalles de la prueba](API.md#verification-status).
+> Para jugar necesitas una cuenta Microsoft con licencia de Java Edition. El 1 de enero de 2027, Flenvar 0.65.0 llegó a la comprobación de licencia en Windows (HTTP 200). La cuenta de prueba no tenía licencia de Java Edition y el proceso se detuvo antes de cargar el perfil. Falta probar el arranque con una cuenta con licencia. [Detalles de la prueba](API.md#verification-status).
 
 ## Primeros pasos
 
-1. Descarga el ZIP de arriba. El botón verde Code descarga el repositorio completo.
-2. El ejecutable no tiene firma digital. Comprueba el SHA-256 del ZIP en PowerShell desde la carpeta de descarga. Si el resultado no coincide, descarta el archivo. Mantén activas las protecciones de Windows.
-3. Extrae la carpeta completa y abre **Flenvar.exe**. Necesitas [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
-4. Prueba primero con una copia de tu mundo. Si vienes de la beta cerrada, cierra Flenvar y guarda una copia de `%LOCALAPPDATA%\Flenvar\alpha-01` antes de actualizar. La beta pública reutiliza esa carpeta.
+1. Descarga el instalador o el ZIP. Cierra Flenvar y haz una copia de `%LOCALAPPDATA%\Flenvar\alpha-01` antes de actualizar.
+2. Ambos ejecutables están sin firmar. Comprueba el SHA-256 de tu descarga con PowerShell. Mantén activas las protecciones de Windows.
+3. Ejecuta el instalador o extrae el ZIP y abre **Flenvar.exe**. Necesitas [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+4. El instalador detecta una instalación registrada y conserva la ruta anterior. Esta actualización aún requiere validación en Windows. El ZIP también guarda los perfiles en el equipo.
 5. Para conectar tu cuenta del juego, elige **Cuentas → Microsoft · Minecraft Java**. La contraseña de Microsoft se introduce en el navegador.
 
+### SHA-256
+
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Flenvar-0.65.0-Public-Beta-1-Windows-x64.zip
+Get-FileHash -Algorithm SHA256 .\Flenvar-Setup-0.65.4-Windows-x64.exe
+Get-FileHash -Algorithm SHA256 .\Flenvar-0.65.4-Portable-Windows-x64.zip
 ```
 
-SHA-256 `923a99c75e73095a21b65086def12b79ea4da2bb682efcd0b657d9b7681c721c`
+- EXE `408c57d14ebaa81a4da623152febd0cac8097c7978035f07487031c13de7ca9a`
+- ZIP `61eeab3a845c016b2459233bcf8c1eb4853042630af7eede53fe91da353e86a3`
+
+En **Acerca de** puedes desactivar la consulta a GitHub al iniciar. Si hay una versión posterior, pulsa **Descargar instalador**. Flenvar compara el SHA-256 y abre la carpeta. Cierra el launcher antes de ejecutar el archivo. Para seguir usando el ZIP, descarga la nueva versión desde aquí.
 
 Las capturas pueden corresponder a una beta anterior.
 
