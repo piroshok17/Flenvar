@@ -1,20 +1,29 @@
 # <img src="media/icon.svg" width="36" alt=""> Flenvar
 
-**0.50.0 · Beta cerrada 24 · Windows x64 · Rust**
+**0.65.0 · Beta pública 1 · Windows x64 · Rust**
 
 [English](README.md) · [Acceso a la API de Minecraft](API.md) · [Privacidad](PRIVACY.md#privacidad) · [Discord](https://discord.gg/bPFFfw7MRw)
 
-Flenvar es un launcher independiente para Minecraft: Java Edition. Elige una instalación en la barra superior y pulsa **Jugar** desde cualquier sección. Flenvar prepara los archivos y ejecuta Java directamente, sin abrir otro launcher.
+[**Descargar Flenvar para Windows x64**](https://github.com/piroshok17/Flenvar/raw/refs/heads/main/downloads/Flenvar-0.65.0-Public-Beta-1-Windows-x64.zip) · [SHA-256](downloads/Flenvar-0.65.0-Public-Beta-1-Windows-x64.zip.sha256)
 
-**¿Dónde se descarga?** La beta es privada. Este repositorio contiene únicamente documentación y capturas.
+Flenvar es un launcher independiente para Minecraft Java Edition. Puedes gestionar instalaciones, importar partidas, organizar mods y probar skins sin invitación. La cuenta de Flenvar es opcional y el acceso a la nube sigue por invitación.
 
-**¿Ya se puede jugar?** Falta confirmar el arranque con una cuenta con licencia. Tras el aviso de aprobación, Microsoft y Xbox autorizaron el acceso en la última prueba real documentada, pero Minecraft rechazó el registro de la aplicación con HTTP 403 antes de comprobar la licencia. [Estado de las pruebas](API.md#verification-status).
+> **Antes de descargar**  
+> Para jugar necesitas una cuenta Microsoft con licencia de Java Edition. La última prueba real documentada terminó en HTTP 403 antes de comprobar la licencia. Aún no hemos confirmado el arranque completo en Windows. [Detalles de la prueba](API.md#verification-status).
 
-## Novedades de la 0.50.0
+## Primeros pasos
 
-En Inicio, pulsa **Mis mundos** para ver las partidas de la instalación activa. Con **Ctrl+F** puedes combinar palabras del nombre, la carpeta, la versión o el modo de juego. Puedes omitir las tildes. Pulsa **Esc** en el buscador para limpiar los filtros. Si falla la lectura de la carpeta, puedes reintentarlo desde la misma pantalla.
+1. Descarga el ZIP de arriba. El botón verde Code descarga el repositorio completo.
+2. El ejecutable no tiene firma digital. Comprueba el SHA-256 del ZIP en PowerShell desde la carpeta de descarga. Si el resultado no coincide, descarta el archivo. Mantén activas las protecciones de Windows.
+3. Extrae la carpeta completa y abre **Flenvar.exe**. Necesitas [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+4. Prueba primero con una copia de tu mundo. Si vienes de la beta cerrada, cierra Flenvar y guarda una copia de `%LOCALAPPDATA%\Flenvar\alpha-01` antes de actualizar. La beta pública reutiliza esa carpeta.
+5. Para conectar tu cuenta del juego, elige **Cuentas → Microsoft · Minecraft Java**. La contraseña de Microsoft se introduce en el navegador.
 
-En Personalización, **Descartar cambios** recupera la skin anterior sin borrar la copia guardada. Después de probar la del perfil, pulsa **Volver a la skin local** para recuperar la de la instalación.
+```powershell
+Get-FileHash -Algorithm SHA256 .\Flenvar-0.65.0-Public-Beta-1-Windows-x64.zip
+```
+
+SHA-256 `923a99c75e73095a21b65086def12b79ea4da2bb682efcd0b657d9b7681c721c`
 
 Las capturas pueden corresponder a una beta anterior.
 

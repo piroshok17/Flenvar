@@ -1,6 +1,6 @@
 # Minecraft service access
 
-[Flenvar 0.50.0 Closed Beta 24](README.md) · [Session handling](PRIVACY.md#privacy)
+[Flenvar 0.65.0 Public Beta 1](README.md) · [Session handling](PRIVACY.md#privacy)
 
 Flenvar is a Windows desktop client. The player initiates sign-in in the account menu. Browsing local installations and editing settings do not require a Minecraft session.
 
@@ -20,16 +20,16 @@ Flenvar is a Windows desktop client. The player initiates sign-in in the account
 
 ## Verification status
 
-The developer received an approval notice for the reviewed batch on 30 December 2026. The notice did not identify an individual application ID. In the latest documented Windows test on version 0.47.0 (31 December 2026), Microsoft and Xbox authorization succeeded. Minecraft returned HTTP 403 at `login_with_xbox`. Flenvar classified the response as `INVALID_APP_REGISTRATION` and stopped before the entitlement and profile requests. This result says nothing about the player's license.
+Mojang Enforcement confirmed AppID approval on 31 December 2026 and advised allowing up to another 24 hours for access. In the latest documented Windows test on version 0.47.0 (31 December 2026), Microsoft and Xbox authorization succeeded. Minecraft returned HTTP 403 at `login_with_xbox`. Flenvar classified the response as `INVALID_APP_REGISTRATION` and stopped before the entitlement and profile requests. This result says nothing about the player's license.
 
-### Closed Beta 24 checks
+### Public Beta 1 checks
 
 The Flenvar profile and password reset flow are separate from Microsoft authorization. Recovery was tested with simulated responses.
 
 | Check | Result |
 | --- | --- |
-| Rust suite on Linux | 101 passed, 0 failed, 6 ignored |
-| Desktop interface in Chromium | Checked world search, late responses, retry, keyboard controls and saved skins after restart. The layout check covered seven languages at seven viewport sizes. |
+| Rust suite on Linux | 116 passed, 0 failed, 7 ignored |
+| Desktop interface in Chromium | Checked world search, late responses, retry, keyboard controls and saved skins after restart. Seven views were opened without a Flenvar login in each of the seven languages at 1240 × 750. |
 | Simulated account flows | Checked registration, recovery, tester controls and the application registration error. |
 | Windows x64 | Cross-compiled. Live Minecraft sign-in and gameplay remain unverified in this build. |
 
