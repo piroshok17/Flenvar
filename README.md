@@ -9,7 +9,7 @@
 Flenvar is an independent launcher for Minecraft Java Edition. Manage installations, import saves, organize mods and preview skins without an invitation. A Flenvar account is optional. Cloud profiles remain invite-only.
 
 > **Before you download**  
-> Playing requires a Microsoft account with a Java Edition license. The last documented live test returned HTTP 403 before the license check. We have yet to verify a full Windows game launch. [Test details](API.md#verification-status).
+> Playing requires a Microsoft account with a Java Edition license. On 1 January 2027, Flenvar reached the license check on Windows (HTTP 200). The test account had no Java Edition license, so the launcher stopped before loading a player profile. Launching the game with a licensed account remains unverified. [Test details](API.md#verification-status).
 
 ## Getting started
 

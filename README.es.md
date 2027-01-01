@@ -9,7 +9,7 @@
 Flenvar es un launcher independiente para Minecraft Java Edition. Puedes gestionar instalaciones, importar partidas, organizar mods y probar skins sin invitación. La cuenta de Flenvar es opcional y el acceso a la nube sigue por invitación.
 
 > **Antes de descargar**  
-> Para jugar necesitas una cuenta Microsoft con licencia de Java Edition. La última prueba real documentada terminó en HTTP 403 antes de comprobar la licencia. Aún no hemos confirmado el arranque completo en Windows. [Detalles de la prueba](API.md#verification-status).
+> Para jugar necesitas una cuenta Microsoft con licencia de Java Edition. El 1 de enero de 2027, Flenvar llegó a la comprobación de licencia en Windows (HTTP 200). La cuenta de prueba no tenía licencia de Java Edition y el proceso se detuvo antes de cargar el perfil. Falta probar el arranque con una cuenta con licencia. [Detalles de la prueba](API.md#verification-status).
 
 ## Primeros pasos
 

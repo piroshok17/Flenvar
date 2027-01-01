@@ -20,7 +20,9 @@ Flenvar is a Windows desktop client. The player initiates sign-in in the account
 
 ## Verification status
 
-Mojang Enforcement confirmed AppID approval on 31 December 2026 and advised allowing up to another 24 hours for access. In the latest documented Windows test on version 0.47.0 (31 December 2026), Microsoft and Xbox authorization succeeded. Minecraft returned HTTP 403 at `login_with_xbox`. Flenvar classified the response as `INVALID_APP_REGISTRATION` and stopped before the entitlement and profile requests. This result says nothing about the player's license.
+On 1 January 2027, a Windows test of Flenvar 0.65.0 using the bundled AppID and device code flow reached Minecraft Entitlements (HTTP 200). Microsoft, Xbox, XSTS and Minecraft authentication succeeded. Flenvar found no recognized Java Edition entitlement, as expected for this account, and stopped before the profile request. HTTP 200 confirms that the request succeeded. It does not establish ownership.
+
+Mojang Enforcement confirmed API access for the AppID on 31 December 2026. The HTTP 403 at `login_with_xbox` reported on 0.47.0 did not recur in the January test. API access does not imply endorsement of Flenvar.
 
 ### Public Beta 1 checks
 
@@ -31,7 +33,7 @@ The Flenvar profile and password reset flow are separate from Microsoft authoriz
 | Rust suite on Linux | 116 passed, 0 failed, 7 ignored |
 | Desktop interface in Chromium | Checked world search, late responses, retry, keyboard controls and saved skins after restart. Seven views were opened without a Flenvar login in each of the seven languages at 1240 × 750. |
 | Simulated account flows | Checked registration, recovery, tester controls and the application registration error. |
-| Windows x64 | Cross-compiled. Live Minecraft sign-in and gameplay remain unverified in this build. |
+| Windows x64 | Tested through the entitlement check with an unlicensed account. Profile retrieval, game launch and multiplayer still need a live test with a licensed account. |
 
 Launch diagnostics can check the selected Java 21 or 25 runtime and resolve the main class with `--dry-run`. The optional graphics check uses LWJGL to request a hidden OpenGL 3.3 context without loading Minecraft, mods or account data. A successful check does not establish game compatibility.
 
